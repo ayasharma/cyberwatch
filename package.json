@@ -1,0 +1,1 @@
+{"name":"cyberwatch","private":true,"version":"1.0.0","type":"module","engines":{"node":"24.x"},"scripts":{"dev":"node --env-file-if-exists=.env.local dev.js","test":"node --test tests/*.test.js"}}
